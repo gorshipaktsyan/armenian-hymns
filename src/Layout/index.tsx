@@ -11,6 +11,27 @@ import { setFontSize, setTitle } from '../utils';
 import { useDoubleTap } from '../utils/hooks';
 import { AppBar, Drawer } from '../view/components';
 
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics, logEvent } from "firebase/analytics";
+
+// Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyDFv_OxLXgoolLn0gF0PQAmbEKBOW_rrqQ",
+  authDomain: "armenian-hymns.firebaseapp.com",
+  projectId: "armenian-hymns",
+  storageBucket: "armenian-hymns.appspot.com",
+  messagingSenderId: "209713741310",
+  appId: "1:209713741310:web:532c821f856816dd0314af",
+  measurementId: "G-5WW5WDS60H"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+
+// Initialize Analytics
+const analytics = getAnalytics(app);
+
 function Layout() {
   const settings = useSelector((state: RootState) => state.settings);
   const currentHymns = useSelector((state: RootState) => state.currentHymns.currentHymns);
@@ -31,6 +52,12 @@ function Layout() {
     });
     title && dispatch(setAppBarTitle(title));
   }, [currentHymns, pathname, dispatch, settings.language]);
+
+  useEffect(() => {
+    const item_id = currentHymns.map(el => el.number).join(',');
+    const item_name = `Hymn ${item_id}`
+    logEvent(analytics, 'hymn_number', {number: item_id});
+  }, [currentHymns]);
 
   useEffect(() => {
     window.scrollTo(0, 0);

@@ -1,6 +1,6 @@
 import { useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
-
+import packageJson from '../../../../../package.json';
 import { Box, List, ListItem, ListItemButton } from '@mui/material';
 
 import { setLetter } from '../../../../redux/slice/alphabeticalSlice';
@@ -54,7 +54,7 @@ function DrawerComponent({ fontSize, dispatch, lg }: DrawerComponent) {
         </List>
       </StyledBox>
       <StyledVersionText>
-        <p>{lg.version}: 1.0.0</p>
+        <p>{lg.version}: {packageJson.version}</p>
       </StyledVersionText>
     </StyledDrawer>
   );

@@ -1,5 +1,4 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-
 import { InitStateNames } from '../../config/constants';
 import { HymnType } from '../../types';
 

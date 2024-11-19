@@ -16,7 +16,11 @@ const DrawerStyledComponents = {
     marginLeft: '10px',
     position: 'absolute',
     bottom: 10,
-    fontSize: '13px'
+    fontSize: '13px',
+
+    '& p': {
+      marginLeft: '5px'
+    }
   })
 };
 
