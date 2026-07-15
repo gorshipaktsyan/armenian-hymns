@@ -1,7 +1,7 @@
 {
   "homepage": "https://armenian-hymns.web.app/",
   "name": "armhymns",
-  "version": "1.0.3",
+  "version": "1.0.8",
   "private": true,
   "dependencies": {
     "@babel/core": "^7.16.0",

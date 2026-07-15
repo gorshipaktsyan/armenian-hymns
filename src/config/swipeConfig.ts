@@ -1,5 +1,5 @@
 const swipeConfig = {
-  delta: 10,
+  delta: 100,
   preventScrollOnSwipe: false,
   trackTouch: true,
   trackMouse: false,
