@@ -9,7 +9,7 @@ import { setAppBarTitle } from '../redux/slice/appBarSlice';
 import { AppDispatch, RootState } from '../redux/store';
 import { setFontSize, setTitle } from '../utils';
 import { useDoubleTap } from '../utils/hooks';
-import { AppBar, Drawer } from '../view/components';
+import { AppBar, Drawer, UpdateBanner } from '../view/components';
 
 // Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
@@ -70,6 +70,7 @@ function Layout() {
       <Box className="container">
         <App />
       </Box>
+      <UpdateBanner />
     </Box>
   );
 }

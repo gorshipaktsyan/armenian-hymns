@@ -6,6 +6,12 @@
       "runtimeExecutable": "env",
       "runtimeArgs": ["BROWSER=none", "PORT=3100", "npm", "start"],
       "port": 3100
+    },
+    {
+      "name": "static-build",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "5050", "--directory", "build"],
+      "port": 5050
     }
   ]
 }

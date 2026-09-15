@@ -10,6 +10,7 @@ const InitStateNames = {
   settings: 'settings',
   subtitles: 'subtitles',
   titles: 'titles',
+  update: 'update',
   alphabeticalIndex: 'alphabeticalIndex'
 };
 export default InitStateNames;

@@ -116,6 +116,10 @@ export default interface LanguageTypes {
       description: string;
     };
   };
+  update: {
+    newVersion: string;
+    update: string;
+  };
   settings: {
     fontSize: string;
     arrows: string;

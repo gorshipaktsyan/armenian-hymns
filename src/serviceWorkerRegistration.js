@@ -1,4 +1,3 @@
-import { toast } from 'react-toastify';
 // This optional code is used to register a service worker.
 // register() is not called by default.
 
@@ -84,14 +83,6 @@ function registerValidSW(swUrl, config) {
                 'New content is available and will be used when all ' +
                   'tabs for this page are closed. See https://cra.link/PWA.'
               );
-              toast.info(`Update available! To update, close all windows and reopen.`, {
-                toastId: 'appUpdateAvailable',
-                // Prevent duplicate toasts
-                onClick: () => window.close(),
-                // Closes windows on click
-                autoClose: false
-                // Prevents toast from auto closing
-              });
               // Execute callback
               if (config && config.onUpdate) {
                 config.onUpdate(registration);

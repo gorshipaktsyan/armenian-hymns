@@ -201,6 +201,11 @@ const armenian = {
     }
   },
 
+  update: {
+    newVersion: 'Հասանելի է նոր տարբերակ',
+    update: 'Թարմացնել'
+  },
+
   settings: {
     fontSize: 'Տառատեսակի չափը',
     arrows: 'Սլաքներ',

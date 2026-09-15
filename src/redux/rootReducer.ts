@@ -12,6 +12,7 @@ import searchReducer from './slice/searchSlice';
 import settingsReducer from './slice/settingsSlice';
 import subtitlesReducer from './slice/subtitlesSlice';
 import titlesReducer from './slice/titlesSlice';
+import updateReducer from './slice/updateSlice';
 
 const rootReducer = combineReducers({
   bookmarks: bookmarksReducer,
@@ -25,6 +26,7 @@ const rootReducer = combineReducers({
   hymns: hymnsReducer,
   titles: titlesReducer,
   subtitles: subtitlesReducer,
+  update: updateReducer,
   alphabeticalIndex: alphabeticalIndexReducer
 });
 
