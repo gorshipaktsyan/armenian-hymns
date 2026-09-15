@@ -6,6 +6,7 @@ import NavItemsTypes from './navItemsType';
 import SavedHymn from './savedHymn';
 import SearchedHymns from './searchedHymns';
 import Subtitles from './subtitles';
+import ThemeState from './themeState';
 import Titles from './titles';
 
 export type {
@@ -17,5 +18,6 @@ export type {
   SavedHymn,
   SearchedHymns,
   Subtitles,
+  ThemeState,
   Titles
 };

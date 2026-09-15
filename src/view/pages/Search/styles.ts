@@ -1,17 +1,18 @@
 import { Button, TextField } from '@mui/material';
-import { styled } from '@mui/system';
+import { styled } from '@mui/material/styles';
 
 const SearchStyledComponents = {
-  StyledSearchButton: styled(Button)({
+  StyledSearchButton: styled(Button)(({ theme }) => ({
     width: '50%',
     maxWidth: '150px',
     height: '50px',
-    background: 'black',
+    color: theme.palette.accent.contrastText,
+    background: theme.palette.accent.main,
     marginTop: '20px',
     '&:hover': {
-      background: 'black'
+      background: theme.palette.accent.main
     }
-  }),
+  })),
   StyledForm: styled('div')({
     display: 'flex',
     alignItems: 'center',

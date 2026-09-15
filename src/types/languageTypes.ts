@@ -122,5 +122,9 @@ export default interface LanguageTypes {
     off: string;
     on: string;
     searchByEnglishNumber: string;
+    theme: string;
+    light: string;
+    dark: string;
+    system: string;
   };
 }

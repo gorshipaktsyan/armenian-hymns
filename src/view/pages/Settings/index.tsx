@@ -12,6 +12,7 @@ import { RootState } from '../../../redux/store';
 import { StyledComponents } from '../../styles';
 
 import SettingsStyledComponents from './styles';
+import ThemeModeSelector from './ThemeModeSelector';
 const { StyledBox } = StyledComponents;
 const { StyledSetList, StyledSetListItem, StyledSetTpg, ArrowSetBox } = SettingsStyledComponents;
 
@@ -73,6 +74,8 @@ export default function Settings() {
             <StyledSetTpg>{language.settings.on}</StyledSetTpg>
           </ArrowSetBox>
         </StyledSetListItem>
+        <Divider sx={{ width: '350px', marginTop: '15px' }} />
+        <ThemeModeSelector />
       </StyledSetList>
     </StyledBox>
   );

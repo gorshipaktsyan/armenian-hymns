@@ -1,10 +1,10 @@
-import styled from '@emotion/styled';
 import { Box } from '@mui/material';
+import { styled } from '@mui/material/styles';
 
-const StyledApp = styled(Box)({
+const StyledApp = styled(Box)(({ theme }) => ({
   minHeight: '100dvh',
-  backgroundColor: '#fdfde8',
+  backgroundColor: theme.palette.background.default,
   paddingTop: '64px'
-});
+}));
 
 export default StyledApp;

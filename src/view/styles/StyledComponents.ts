@@ -1,5 +1,5 @@
-import styled from '@emotion/styled';
 import { Alert, Box, Fab, List, Typography } from '@mui/material';
+import { styled } from '@mui/material/styles';
 
 const StyledComponents = {
   StyledBox: styled(Box)({
@@ -13,26 +13,27 @@ const StyledComponents = {
     padding: '0px 20px 20px 20px',
     textAlign: 'justify'
   }),
-  StyledLink: styled('a')({
-    color: 'black',
+  StyledLink: styled('a')(({ theme }) => ({
+    color: theme.palette.text.primary,
     ':hover': {
-      color: 'grey'
+      color: theme.palette.text.secondary
     }
-  }),
+  })),
   StyledList: styled(List)({
     display: 'grid',
     width: '100%',
     paddingBottom: '100px',
     maxWidth: '650px'
   }),
-  StyledFab: styled(Fab)({
+  StyledFab: styled(Fab)(({ theme }) => ({
     zIndex: 1000,
     position: 'fixed',
     bottom: '30px',
     right: '30px',
-    backgroundColor: 'black',
-    '&:hover': { backgroundColor: 'black' }
-  }),
+    color: theme.palette.accent.contrastText,
+    backgroundColor: theme.palette.accent.main,
+    '&:hover': { backgroundColor: theme.palette.accent.main }
+  })),
   StyledAlert: styled(Alert)({
     width: '100%',
     marginTop: '50px'

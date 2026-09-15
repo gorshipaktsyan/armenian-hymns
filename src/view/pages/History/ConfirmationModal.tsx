@@ -19,7 +19,9 @@ export default function ConfirmModal({
   return (
     <Dialog open={isConfirmOpen} onClose={() => dispatch(setIsConfirmOpen(false))}>
       <DialogContent>
-        <DialogContentText sx={{ color: 'black' }}>{language.history.dialog}</DialogContentText>
+        <DialogContentText sx={{ color: 'text.primary' }}>
+          {language.history.dialog}
+        </DialogContentText>
       </DialogContent>
       <DialogActions>
         <Button autoFocus onClick={() => dispatch(setIsConfirmOpen(false))}>

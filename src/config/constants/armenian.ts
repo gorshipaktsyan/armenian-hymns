@@ -206,7 +206,11 @@ const armenian = {
     arrows: 'Սլաքներ',
     off: 'Անջատել',
     on: 'Միացնել',
-    searchByEnglishNumber: 'Որոնել ըստ անգլերեն համարի'
+    searchByEnglishNumber: 'Որոնել ըստ անգլերեն համարի',
+    theme: 'Ռեժիմ',
+    light: 'Լուսավոր',
+    dark: 'Մուգ',
+    system: 'Համակարգ'
   }
 };
 

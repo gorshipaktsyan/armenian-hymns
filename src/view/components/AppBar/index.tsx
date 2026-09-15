@@ -20,7 +20,9 @@ function AppBarComponent({ lg }: AppBarComponentProps) {
         position="fixed"
         component="nav"
         sx={{
-          backgroundColor: 'black',
+          backgroundColor: 'accent.main',
+          backgroundImage: 'none',
+          color: 'accent.contrastText',
           zIndex: 1300
         }}>
         <ToolBar setCopyAlert={setCopyAlert} />

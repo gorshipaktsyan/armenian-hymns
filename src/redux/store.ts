@@ -9,13 +9,18 @@ import {
   REHYDRATE
 } from 'redux-persist';
 
-import { configureStore } from '@reduxjs/toolkit';
+import { configureStore, UnknownAction } from '@reduxjs/toolkit';
 
 import persistConfig from '../config/persistConfig';
 
 import rootReducer from './rootReducer';
 
-const persistedReducer = persistReducer(persistConfig, rootReducer);
+type RootReducerState = ReturnType<typeof rootReducer>;
+
+const persistedReducer = persistReducer<RootReducerState, UnknownAction>(
+  persistConfig,
+  rootReducer
+);
 
 const store = configureStore({
   reducer: persistedReducer,

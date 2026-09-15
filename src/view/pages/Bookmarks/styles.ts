@@ -1,15 +1,15 @@
-import styled from '@emotion/styled';
 import { Button } from '@mui/material';
+import { styled } from '@mui/material/styles';
 
 const BookmarksStyledComponents = {
-  StyledOpenButton: styled(Button)({
+  StyledOpenButton: styled(Button)(({ theme }) => ({
     border: '1px solid',
     width: '150px',
-    color: 'black',
+    color: theme.palette.text.primary,
     '&:hover': {
-      backgroundColor: '#f0f0dc'
+      backgroundColor: theme.palette.rowHover
     }
-  })
+  }))
 };
 
 export default BookmarksStyledComponents;

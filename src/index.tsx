@@ -6,6 +6,7 @@ import { PersistGate } from 'redux-persist/integration/react';
 
 import store, { persistor } from './redux/store';
 import Layout from './Layout';
+import { AppThemeProvider } from './theme';
 import reportWebVitals from './reportWebVitals';
 import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 
@@ -17,7 +18,9 @@ root.render(
     <BrowserRouter>
       <Provider store={store}>
         <PersistGate loading={null} persistor={persistor}>
-          <Layout />
+          <AppThemeProvider>
+            <Layout />
+          </AppThemeProvider>
         </PersistGate>
       </Provider>
     </BrowserRouter>

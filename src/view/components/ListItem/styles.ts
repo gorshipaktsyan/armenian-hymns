@@ -1,24 +1,24 @@
-import styled from '@emotion/styled';
 import { Box, Icon, ListItem } from '@mui/material';
+import { styled } from '@mui/material/styles';
 
 const ListItemStyledComponents = {
   StyledListItem: styled(Box)({
     display: 'flex',
     alignItems: 'center'
   }),
-  StyledListItemText: styled(ListItem)({
+  StyledListItemText: styled(ListItem)(({ theme }) => ({
     display: 'flex',
     justifyContent: 'space-between',
     padding: '5px 5px',
     '&:hover': {
-      backgroundColor: '#f0f0dc',
+      backgroundColor: theme.palette.rowHover,
       cursor: 'pointer'
     }
-  }),
-  StyledDeletedIcon: styled(Icon)({
+  })),
+  StyledDeletedIcon: styled(Icon)(({ theme }) => ({
     marginRight: '10px',
-    '&:hover': { color: 'grey', cursor: 'pointer' }
-  }),
+    '&:hover': { color: theme.palette.text.secondary, cursor: 'pointer' }
+  })),
   StyledText: styled(Box)({
     padding: '5px'
   })

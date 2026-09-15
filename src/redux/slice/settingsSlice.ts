@@ -1,7 +1,7 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
 
 import { armenian, InitStateNames } from '../../config/constants';
-import { LanguageTypes } from '../../types';
+import { LanguageTypes, ThemeState } from '../../types';
 
 interface SettingsState {
   fontSize: number;
@@ -9,6 +9,7 @@ interface SettingsState {
   isAllowToUseArrows: boolean;
   isMobile: boolean;
   language: LanguageTypes;
+  themeState: ThemeState;
 }
 
 const initialState: SettingsState = {
@@ -16,7 +17,8 @@ const initialState: SettingsState = {
   isEngSearchVisible: false,
   isAllowToUseArrows: false,
   isMobile: navigator.maxTouchPoints > 0,
-  language: armenian
+  language: armenian,
+  themeState: 'system'
 };
 
 export const settingsSlice = createSlice({
@@ -31,11 +33,14 @@ export const settingsSlice = createSlice({
     },
     setIsAllowToUseArrows: (state, action: PayloadAction<boolean>) => {
       state.isAllowToUseArrows = action.payload;
+    },
+    setThemeState: (state, action: PayloadAction<ThemeState>) => {
+      state.themeState = action.payload;
     }
   }
 });
 
-export const { changeFontSize, setIsEngSearchVisible, setIsAllowToUseArrows } =
+export const { changeFontSize, setIsEngSearchVisible, setIsAllowToUseArrows, setThemeState } =
   settingsSlice.actions;
 
 export default settingsSlice.reducer;
